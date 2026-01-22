@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Охотник за птицами</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <div class="score-container">Очки: <span id="score">0</span></div>
+            <div class="time-container">Время: <span id="time">02:00</span></div>
+        </div>
+        
+        <canvas id="gameCanvas" width="800" height="500"></canvas>
+        
+        <div class="controls">
+            <p>Управление: A D для движения, ПРОБЕЛ для стрельбы</p>
+            <p>Цель: сбить как можно больше птиц за 2 минуты!</p>
+            <div class="bird-info">
+                <div class="bird-type">
+                    <div class="bird-color small-bird"></div>
+                    <span>Маленькая птица: 1 очко, быстрая</span>
+                </div>
+                <div class="bird-type">
+                    <div class="bird-color medium-bird"></div>
+                    <span>Средняя птица: 1 очко, средняя скорость</span>
+                </div>
+                <div class="bird-type">
+                    <div class="bird-color large-bird"></div>
+                    <span>Большая птица: 1 очко, медленная</span>
+                </div>
+            </div>
+        </div>
+        
+        <div id="startScreen" class="start-screen">
+            <h1>ОХОТНИК ЗА ПТИЦАМИ</h1>
+            <h2>Управление:</h2>
+            <p>← → Стрелки - движение влево/вправо</p>
+            <p>ПРОБЕЛ - стрельба</p>
+            <p>Цель: сбить как можно больше птиц за 2 минуты!</p>
+            <button id="startButton">Начать игру</button>
+        </div>
+        
+        <div id="endScreen" class="end-screen hidden">
+            <div class="game-over">ИГРА ОКОНЧЕНА!</div>
+            <div class="final-score">Ваш счет: <span id="finalScore">0</span></div>
+            <p>Вы сбили <span id="birdsShot">0</span> птиц</p>
+            <button id="restartButton">Играть снова</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
